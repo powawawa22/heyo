@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/dgprops/sign"
+	"$nodecal" 1
+}

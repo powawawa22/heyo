@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/eunoia/tiara"
+//	"$halflambert"	"1"
+
+//	"$bumpmap" "models/eunoia/flatnormal"
+	"$phong" "1"
+
+	"$lightwarptexture"	"models/eunoia/lightwarp"
+	"$selfillum" 0
+}

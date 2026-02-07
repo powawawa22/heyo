@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/nash/palm"
+//	"$halflambert"	"1"
+
+//	"$bumpmap" "models/nash/flatnormal"
+	"$phong" "1"
+	"$nodecal" "1"
+
+	"$lightwarptexture"	"models/nash/lightwarp"
+//	"$selfillum" 0
+}
